@@ -1,5 +1,5 @@
 <h1 align="center">Roger Jiménez</h1>
-<h3 align="center">Senior Full Stack Developer · Integrations, Process Automation & Generative AI</h3>
+<h3 align="center">Senior Full Stack Developer · Generative AI, Integrations & Process Automation</h3>
 
 <p align="center">
   <a href="https://www.devrogerzen.com"><img src="https://img.shields.io/badge/Portfolio-devrogerzen.com-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
@@ -70,6 +70,18 @@ Spring Boot microservices with **Eureka** service discovery, a Git-backed **Conf
 
 `Java` `Spring Boot` `Spring Cloud` `MySQL` `GitHub Actions`
 
+### Real estate automation bots · RPA
+*Real estate investment group (US and Spain) · in production since 2024 · private code*
+
+Power Automate Desktop bots that keep track of 1,000+ properties without manual checks.
+
+- **Tax status, Wayne County (Michigan):** address search on the county portal, tax data by fiscal year, special statuses (foreclosed, delinquent, paid) and the taxpayer or LLC behind each property, written straight to Excel.
+- **Market tracking, Zillow (Detroit):** reads the listing links from an Excel workbook on SharePoint, opens each one in Edge and records price, status, price cuts, days on Zillow, views and saves, time-stamped. Zillow's CSS class names are auto-generated and change, so every field is anchored on stable `data-testid` attributes instead of the recorder's text-bound selectors. Optional fields such as price cuts fall back to empty instead of failing the batch.
+- **Electricity contracts (Spain):** walks every contract and its invoice tables on the energy provider's customer portal and consolidates everything in one Excel workbook.
+- **Resilient runs:** configurable timeouts with browser re-attach, regex normalization of portal data and error blocks that skip a missing record instead of stopping the batch.
+
+`Power Automate Desktop` `RPA` `Web scraping` `Excel` `SharePoint` `Regex`
+
 ---
 
 ## Tech stack
@@ -93,6 +105,9 @@ Spring Boot microservices with **Eureka** service discovery, a Git-backed **Conf
 ![MUI](https://img.shields.io/badge/MUI-007FFF?style=for-the-badge&logo=mui&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Styled Components](https://img.shields.io/badge/Styled_Components-DB7093?style=for-the-badge&logo=styledcomponents&logoColor=white)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white)
+![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?style=for-the-badge&logo=capacitor&logoColor=white)
 
 **Backend and APIs**
 
@@ -158,6 +173,8 @@ Spring Boot microservices with **Eureka** service discovery, a Git-backed **Conf
 ![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white)
 
 ---
+
+I also write about front-end architecture on my [blog](https://www.devrogerzen.com/blog): Atomic Design in React, Storybook, testing with Vitest and React Testing Library, and PWAs (in Spanish).
 
 ## Open to opportunities
 
