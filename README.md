@@ -1,52 +1,164 @@
-# Roger Jiménez
+<h1 align="center">Roger Jiménez</h1>
+<h3 align="center">Senior Full Stack Developer · Integrations, Process Automation & Generative AI</h3>
 
-**Software Engineer | Process Automation & AI Integration**
+<p align="center">
+  <a href="https://www.devrogerzen.com"><img src="https://img.shields.io/badge/Portfolio-devrogerzen.com-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/devrogerzen/"><img src="https://img.shields.io/badge/LinkedIn-devrogerzen-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:devrogerzen@hotmail.com"><img src="https://img.shields.io/badge/Email-devrogerzen%40hotmail.com-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email"></a>
+</p>
 
-20+ years in IT. 6+ years building software. Based in Buenos Aires, working with global teams.
-
-I focus on systems that connect business with code — automated workflows, AI integrations, and full-stack web applications that operate at scale. Most recent project delivered $100K+ in annual savings through intelligent automation at a real estate investment firm.
+20+ years in IT, from infrastructure and networking to full-stack development. I build production software that connects business systems: accounting and ERP integrations, e-commerce platforms, process automation and applied generative AI. Based in Buenos Aires, working remotely with teams in the US and Europe.
 
 ---
 
-## Tech Stack
+## What I build
 
-![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-%236DB33F.svg?style=for-the-badge&logo=SpringBoot&logoColor=white)
-![React Native](https://img.shields.io/badge/React%20Native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![Microsoft SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-%230072C6.svg?style=for-the-badge&logo=microsoft-azure&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)
-![Power Automate](https://img.shields.io/badge/Power%20Automate-%230066FF.svg?style=for-the-badge&logo=microsoft&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-%23412991.svg?style=for-the-badge&logo=openai&logoColor=white)
-![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens)
+- **Integrations and data pipelines:** ERP and accounting sync (Odoo), REST APIs, webhooks, queues and idempotent loads on serverless Azure.
+- **Full-stack products:** Next.js and React on top of Node.js and TypeScript services, with PostgreSQL / Supabase.
+- **Applied generative AI:** RAG, multi-agent systems with LangGraph, FastAPI services with observability, and Microsoft Copilot agents for business teams.
+- **Process automation:** RPA with Power Automate Desktop, Power Query, VBA and n8n.
+
+---
+
+## Featured work
+
+### Accounting sync · Propertyware → Odoo 19
+*Real estate investment group (US and Europe) · in production · private code*
+
+Daily sync that keeps Odoo as a complete, up-to-date mirror of the books of 120+ portfolios, from historical balances to today. It replaced manual data entry and enables role-based reporting for management and investors.
+
+- Serverless architecture on **Azure Functions (TypeScript)**: timer trigger, Storage Queue worker and a distributed lock based on Blob Storage leases.
+- **Idempotent** journal entries through the **Odoo JSON-2 API** with external IDs, field-by-field diffing and **all-or-nothing** loads per portfolio with rollback.
+- Audit-safe by design: cancels instead of deleting, respects accounting lock dates, dry run by default and HTML run reports by email (Azure Communication Services).
+
+`TypeScript` `Azure Functions` `Blob Storage` `Odoo` `REST APIs`
+
+### Spanish cadastre bulk lookup
+*Real estate investment group · in use · private code*
+
+Tool that gets the official data of thousands of properties in Spain in a single run.
+
+- Parses the official bulk XML and maps parent references, child references and construction units.
+- Throttled crawler, calibrated by testing, that works within the limits of the public Catastro web services.
+- Results in **Azure Cosmos DB** with stored procedures, an **Express** API and a **React + TanStack Table** front end with filters, Excel export and live progress through Server-Sent Events. Deployed on Azure App Service and Static Web Apps with GitHub Actions.
+
+`React` `Node.js` `Express` `Azure Cosmos DB` `Azure`
+
+### RogZen · e-commerce platform
+*My own business · in production · private code · [rogzen.com](https://www.rogzen.com)*
+
+- **Headless store** on the Tiendanube API: Next.js, React, TypeScript and Tailwind, with draft-order checkout, HMAC-signed webhooks, server-side Meta Conversions API and structured data for search engines.
+- **All-in-one back office** connected to Mercado Libre, Mercado Pago, Tiendanube and Meta: every sale reconciled against actual payouts, real margins and cash flow, central stock kept in sync across both sales channels, Mercado Libre listings and promotions through the API, customer service, marketing metrics and competitor tracking.
+- **PostgreSQL on Supabase** with scheduled jobs, row-level security, scheduled sync through GitHub Actions, webhooks with a queue and token locking, and Telegram alerts.
+
+`Next.js` `TypeScript` `PostgreSQL` `Supabase` `Tailwind CSS` `Vercel`
+
+### [Colibrí Intelligence](https://github.com/DevRogerZen/codetest-AI-final) · multi-agent AI system
+*Final project of AI Engineering (Coderhouse) · public repo*
+
+- **LangGraph** supervisor with specialist agents and a deterministic validator.
+- **Hybrid RAG** (BM25 + vector search fused with RRF) over ChromaDB, with source verification and "I don't know" when the knowledge base is not enough.
+- **FastAPI** with Pydantic contracts, SSE streaming, a Redis queue with workers, **human-in-the-loop** approval for costly actions and conversation memory that survives restarts.
+- Observability with **Arize Phoenix / OpenTelemetry** (latency, tokens and cost per answer), six services in Docker Compose and an automated test suite with pytest.
+
+`Python` `LangGraph` `LangChain` `FastAPI` `Redis` `ChromaDB` `Docker`
+
+### [Banking microservices ecosystem](https://github.com/DevRogerZen/Bank-MicroserviciosApi)
+*Final activity of the FinTech diploma, UTN-BA · public repo*
+
+Spring Boot microservices with **Eureka** service discovery, a Git-backed **Config Server** and **OpenFeign** clients; JPA with MySQL, OpenAPI documentation and CI with GitHub Actions.
+
+`Java` `Spring Boot` `Spring Cloud` `MySQL` `GitHub Actions`
+
+---
+
+## Tech stack
+
+**Languages**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+**Frontend and mobile**
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![MUI](https://img.shields.io/badge/MUI-007FFF?style=for-the-badge&logo=mui&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+
+**Backend and APIs**
+
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
+![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
+![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white)
+
+**Data**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-FF4438?style=for-the-badge&logo=redis&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=firebase&logoColor=white)
+![Azure Cosmos DB](https://img.shields.io/badge/Azure_Cosmos_DB-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+
+**Cloud and DevOps**
+
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Azure Functions](https://img.shields.io/badge/Azure_Functions-0062AD?style=for-the-badge&logo=azurefunctions&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+**Testing and tools**
+
+![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
+![JUnit](https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
----
+**AI**
 
-## What I work on
+![OpenAI API](https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Anthropic Claude](https://img.shields.io/badge/Anthropic_Claude-191919?style=for-the-badge&logo=anthropic&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-555555?style=for-the-badge&logoColor=white)
+![Microsoft Copilot](https://img.shields.io/badge/Microsoft_Copilot-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
 
-- Process automation with RPA, Power Automate and custom scripts
-- AI integration with OpenAI, LangChain, MCP Protocol and open source LLMs
-- Full-stack web applications with React, Node.js, Java and Spring Boot
-- Data pipelines, CRM integrations and business intelligence dashboards
+**Automation and business systems**
+
+![Power Automate](https://img.shields.io/badge/Power_Automate-0066FF?style=for-the-badge&logo=powerautomate&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![Zapier](https://img.shields.io/badge/Zapier-FF4F00?style=for-the-badge&logo=zapier&logoColor=white)
+![Odoo](https://img.shields.io/badge/Odoo-714B67?style=for-the-badge&logo=odoo&logoColor=white)
+![Excel / VBA](https://img.shields.io/badge/Excel_/_VBA-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
+![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white)
 
 ---
 
 ## Open to opportunities
 
-Currently open to full-time roles or long-term contracts with teams building serious software in fintech, logistics, ecommerce or real estate tech.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/devrogerzen/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)](https://www.devrogerzen.com)
-
-devrogerzen@outlook.com
+Full-time roles or long-term contracts, remote, with teams building serious software in fintech, real estate tech, e-commerce or applied AI.
