@@ -45,7 +45,7 @@ Tool that gets the official data of thousands of properties in Spain in a single
 `React` `Node.js` `Express` `Azure Cosmos DB` `Azure`
 
 ### RogZen · e-commerce platform
-*My own business · in production · private code · [rogzen.com](https://www.rogzen.com)*
+*Personal project · in production · private code · [rogzen.com](https://www.rogzen.com)*
 
 - **Headless store** on the Tiendanube API: Next.js, React, TypeScript and Tailwind, with draft-order checkout, HMAC-signed webhooks, server-side Meta Conversions API and structured data for search engines.
 - **All-in-one back office** connected to Mercado Libre, Mercado Pago, Tiendanube and Meta: every sale reconciled against actual payouts, real margins and cash flow, central stock kept in sync across both sales channels, Mercado Libre listings and promotions through the API, customer service, marketing metrics and competitor tracking.
