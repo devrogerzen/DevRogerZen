@@ -44,12 +44,17 @@ Tool that gets the official data of thousands of properties in Spain in a single
 
 `React` `Node.js` `Express` `Azure Cosmos DB` `Azure`
 
-### RogZen · e-commerce platform
-*Personal project · in production · private code · [rogzen.com](https://www.rogzen.com)*
+### RogZen · multichannel management panel
+*Management panel and headless store · private code*
 
-- **Headless store** on the Tiendanube API: Next.js, React, TypeScript and Tailwind, with draft-order checkout, HMAC-signed webhooks, server-side Meta Conversions API and structured data for search engines.
-- **All-in-one back office** connected to Mercado Libre, Mercado Pago, Tiendanube and Meta: every sale reconciled against actual payouts, real margins and cash flow, central stock kept in sync across both sales channels, Mercado Libre listings and promotions through the API, customer service, marketing metrics and competitor tracking.
-- **PostgreSQL on Supabase** with scheduled jobs, row-level security, scheduled sync through GitHub Actions, webhooks with a queue and token locking, and Telegram alerts.
+A panel I designed and built that brings Mercado Libre, Mercado Pago, Tiendanube and Meta into one place:
+
+- **Real profit:** every sale reconciled against Mercado Pago payouts (fees, shipping, installments and gross income tax), with margin by product and channel, cash flow and expenses.
+- **Central stock:** one stock per SKU kept in sync between Tiendanube and Mercado Libre, with supplier purchases and product costs.
+- **Sales and pricing:** Mercado Libre listings and promotions through the API, and a price simulator with the real fees.
+- **Customers and marketing:** buyer questions and claims answered from the panel, Meta and store metrics, and an opportunity finder that tracks competitors on Mercado Libre.
+- **Under the hood:** PostgreSQL on Supabase with an append-only raw layer, NUMERIC amounts and row-level security; OAuth 2.0 with single-use refresh tokens; HMAC-signed webhooks with a queue; pg_cron and GitHub Actions jobs with Telegram alerts.
+- **Headless store** on the Tiendanube API, with draft-order checkout, server-side Meta Conversions API and structured data for search engines.
 
 `Next.js` `TypeScript` `PostgreSQL` `Supabase` `Tailwind CSS` `Vercel`
 
